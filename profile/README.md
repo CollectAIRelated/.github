@@ -18,11 +18,11 @@
 
 ## 语音与图像
 
-[sherpa-onnx](https://github.com/CollectAIRelated/sherpa-onnx) · [OmniVoice](https://github.com/CollectAIRelated/OmniVoice) · [ControlNet](https://github.com/CollectAIRelated/ControlNet) · [StableDiffusionUnityTools](https://github.com/CollectAIRelated/StableDiffusionUnityTools) · [Game-Challenge/DALLE2-pytorch](https://github.com/Game-Challenge/DALLE2-pytorch)
+[sherpa-onnx](https://github.com/CollectAIRelated/sherpa-onnx) · [OmniVoice](https://github.com/CollectAIRelated/OmniVoice) · [ControlNet](https://github.com/CollectAIRelated/ControlNet) · [StableDiffusionUnityTools](https://github.com/CollectAIRelated/StableDiffusionUnityTools) · [Game-Challenge/DALLE2-pytorch](https://github.com/Game-Challenge/DALLE2-pytorch) · [ImageReward（文生图偏好评估）](https://github.com/CollectAIRelated/ImageReward)
 
 ## 专题资料
 
-[Game-Challenge/awesome-aigc](https://github.com/Game-Challenge/awesome-aigc) · [Game-Challenge/awesome-pretrained-chinese-nlp-models](https://github.com/Game-Challenge/awesome-pretrained-chinese-nlp-models) · [Game-Challenge/openai-gpt-dev-notes-for-cn-developer](https://github.com/Game-Challenge/openai-gpt-dev-notes-for-cn-developer)
+[awesome-aigc](https://github.com/CollectAIRelated/awesome-aigc) · [awesome-pretrained-chinese-nlp-models](https://github.com/CollectAIRelated/awesome-pretrained-chinese-nlp-models) · [openai-gpt-dev-notes-for-cn-developer](https://github.com/CollectAIRelated/openai-gpt-dev-notes-for-cn-developer)
 
 ## 相关方向
 
