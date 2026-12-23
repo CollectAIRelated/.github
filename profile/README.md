@@ -1,6 +1,6 @@
-# AI 模型与应用
+# AI 应用与集成
 
-智能体设计、模型训练、本地推理、语音和图像生成。
+AI 应用、工作流和集成示例。训练与推理见 AboutAIModels，智能体与扩展见 AboutAIAgents。
 
 [查看全部公开仓库](https://github.com/orgs/CollectAIRelated/repositories) · 以下为精选项目，跨组织项目标明来源。
 
@@ -34,4 +34,4 @@
 
 ## 相关专题
 
-[AI智能体与扩展](https://github.com/AboutAIAgents) · [模型训练与推理](https://github.com/AboutAIModels) · [Unity 总目录与通用组件](https://github.com/AboutUnity) · [游戏开发实验与跨领域示例](https://github.com/Game-Challenge) · [编程书籍与课程](https://github.com/Related-Book) · [开发资源与技术索引](https://github.com/AboutDeveloperResources) · [跨引擎物理](https://github.com/AboutGamePhysics)
+[AI 智能体与扩展](https://github.com/AboutAIAgents) · [模型训练与推理](https://github.com/AboutAIModels) · [Unity 总目录与通用组件](https://github.com/AboutUnity) · [游戏开发实验室](https://github.com/Game-Challenge) · [编程书籍与课程](https://github.com/Related-Book) · [开发资源与技术索引](https://github.com/AboutDeveloperResources) · [跨引擎物理](https://github.com/AboutGamePhysics)
