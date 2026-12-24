@@ -6,7 +6,7 @@ AI 应用、工作流和集成示例。训练与推理见 AboutAIModels，智能
 
 ## 学习智能体
 
-[AboutAIAgents/ai-agent-book](https://github.com/AboutAIAgents/ai-agent-book) · [AboutAIAgents/ai-agents-from-scratch](https://github.com/AboutAIAgents/ai-agents-from-scratch) · [AboutAIAgents/Agentic-Design-Patterns](https://github.com/AboutAIAgents/Agentic-Design-Patterns) · [AboutAIPersonal/forge](https://github.com/AboutAIPersonal/forge)
+[AboutAIAgents/ai-agent-book](https://github.com/AboutAIAgents/ai-agent-book) · [AboutAIAgents/ai-agents-from-scratch](https://github.com/AboutAIAgents/ai-agents-from-scratch) · [AboutAIAgents/Agentic-Design-Patterns](https://github.com/AboutAIAgents/Agentic-Design-Patterns) · [AboutAICoding/forge](https://github.com/AboutAICoding/forge)
 
 ## 训练语言模型
 
@@ -26,7 +26,7 @@ AI 应用、工作流和集成示例。训练与推理见 AboutAIModels，智能
 
 ## 相关方向
 
-[AI 编程助手与开发工具](https://github.com/AboutAIPersonal) · [Python 学习与应用](https://github.com/AboutPythonDev) · [C# 与 .NET](https://github.com/AbooutCSharp)
+[AI 编程助手与开发工具](https://github.com/AboutAICoding) · [Python 学习与应用](https://github.com/AboutPythonDev) · [C# 与 .NET](https://github.com/AbooutCSharp)
 
 ## 相关项目
 
