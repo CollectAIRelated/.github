@@ -26,7 +26,7 @@ AI 应用、工作流和集成示例。训练与推理见 AboutAIModels，智能
 
 ## 相关方向
 
-[个人 AI 编程实验](https://github.com/AboutAIPersonal) · [Python 学习与应用](https://github.com/AboutPythonPersonal) · [C# 与 .NET](https://github.com/AbooutCSharp)
+[AI 编程助手与开发工具](https://github.com/AboutAIPersonal) · [Python 学习与应用](https://github.com/AboutPythonDev) · [C# 与 .NET](https://github.com/AbooutCSharp)
 
 ## 相关项目
 
